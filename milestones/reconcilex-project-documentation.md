@@ -1,7 +1,7 @@
 # ReconcileX — Project Documentation
 
 **Document status:** Initial proposal  
-**Version:** 1.0  
+**Version:** 1.1  
 **Last updated:** 2026-11-14  
 **Project:** ReconcileX — Banking Transaction Reconciliation Platform
 
@@ -94,8 +94,6 @@ Matching thresholds and tolerances should be visible to the user. A reconciliati
 | FR-16 | Provider synchronization is idempotent and does not create duplicate records when the same transaction is fetched again. | Must |
 
 ## 4. Non-functional requirements
-
-These targets are initial design goals and should be reviewed against the expected deployment and data volume.
 
 | ID | Requirement | Initial target / guidance |
 | --- | --- | --- |
@@ -231,16 +229,17 @@ Names are placeholders. Replace them with the complete student roster and agreed
 
 | Student | Assigned role | Main responsibilities |
 | --- | --- | --- |
-| Student A | Business Analyst | Gather requirements, document user needs, and maintain project scope. |
-| Student B | QA Engineer | Define acceptance criteria and verify application behavior. |
-| Student C | UI/UX Designer | Design user flows, wireframes, and application screens. |
-| Student D | DevOps Engineer | Manage deployment environments and delivery automation. |
-| Student E | Solution Architect | Define system architecture, component boundaries, integrations, and technical decisions. |
+| Bianca-Ioana TĂNASE | Business Analyst | Gather requirements, document user needs, and maintain project scope. |
+| Andrei GORNEANU | QA Engineer | Define acceptance criteria and verify application behavior. |
+| Marius-Daniel SAFTA | UI/UX Designer | Design user flows, wireframes, and application screens. |
+| Cezar-Gabriel NAGHI | DevOps Engineer | Manage deployment environments and delivery automation. |
+| Vlad-Ionut ȘALGĂU | Solution Architect | Define system architecture, component boundaries, integrations, and technical decisions. |
 | Student F | Frontend Developer | Implement the dashboard, provider selection, reconciliation results, and issue-review screens. |
-| Gorneanu Andrei | Backend Developer | Implement APIs, provider adapters, data persistence, matching, and discrepancy classification. |
+| Andrei GORNEANU | Backend Developer | Implement APIs, provider adapters, data persistence, matching, and discrepancy classification. |
 
 ## 11. Document changelog
 
 | Version | Date | Contributor | Sections worked on | Change summary |
 | --- | --- | --- | --- | --- |
 | 1.0 | 2026-11-14 | Gorneanu Andrei | Initial document | First iteration of milestone 1 documentation |
+| 1.1 | 2026-11-14 | Gorneanu Andrei | Team roster | Assign roles |
