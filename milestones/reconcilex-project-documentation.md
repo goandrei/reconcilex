@@ -112,19 +112,27 @@ Matching thresholds and tolerances should be visible to the user. A reconciliati
 
 ## 5. Mockups and wireframes
 
-These low-fidelity wireframes define content and navigation, not final visual styling.
+These graphic mockups illustrate the proposed desktop interface and core workflow. They are visual direction for discussion, not final production screens.
 
 ### 5.1 Dashboard
 
-TODO
+The dashboard shows the workspace overview: outstanding work, recent runs, and provider sync health.
+
+![ReconcileX workspace dashboard mockup](reconcilex-dashboard.png)
 
 ### 5.2 Create reconciliation / choose providers
 
-TODO
+The setup screen includes provider selection and explicit matching tolerances. These settings should be saved with the run.
+
+![ReconcileX create reconciliation mockup](reconcilex-create-run.png)
 
 ### 5.3 Reconciliation results and issue review
 
-TODO
+The results screen pairs a filterable issue list with a detail panel. Source records are shown side by side, the differing amount is highlighted, and the classification reason remains visible alongside note and status actions.
+
+![ReconcileX reconciliation results and issue review mockup](reconcilex-results-review.png)
+
+Names, dates, and transaction values in the mockups are illustrative sample data.
 
 ### 5.4 Navigation and interaction notes
 
@@ -234,7 +242,7 @@ Names are placeholders. Replace them with the complete student roster and agreed
 | Marius-Daniel SAFTA | UI/UX Designer | Design user flows, wireframes, and application screens. |
 | Cezar-Gabriel NAGHI | DevOps Engineer | Manage deployment environments and delivery automation. |
 | Vlad-Ionut ȘALGĂU | Solution Architect | Define system architecture, component boundaries, integrations, and technical decisions. |
-| Student F | Frontend Developer | Implement the dashboard, provider selection, reconciliation results, and issue-review screens. |
+| Andrei GORNEANU | Frontend Developer | Implement the dashboard, provider selection, reconciliation results, and issue-review screens. |
 | Andrei GORNEANU | Backend Developer | Implement APIs, provider adapters, data persistence, matching, and discrepancy classification. |
 
 ## 11. Document changelog
@@ -243,3 +251,5 @@ Names are placeholders. Replace them with the complete student roster and agreed
 | --- | --- | --- | --- | --- |
 | 1.0 | 2026-11-14 | Gorneanu Andrei | Initial document | First iteration of milestone 1 documentation |
 | 1.1 | 2026-11-14 | Gorneanu Andrei | Team roster | Assign roles |
+| 1.2 | 2026-11-15 | Gorneanu Andrei | Team roster | Assign Frontend Dev role |
+| 1.3 | 2026-11-15 | Gorneanu Andrei | Mockups and wireframes | Create mockups |
