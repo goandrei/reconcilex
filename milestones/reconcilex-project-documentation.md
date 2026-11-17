@@ -132,8 +132,6 @@ The results screen pairs a filterable issue list with a detail panel. Source rec
 
 ![ReconcileX reconciliation results and issue review mockup](reconcilex-results-review.png)
 
-Names, dates, and transaction values in the mockups are illustrative sample data.
-
 ### 5.4 Navigation and interaction notes
 
 - Keep run status, date range, and issue counts visible while reviewing results.
@@ -199,8 +197,6 @@ erDiagram
 
 ## 7. Proposed technology stack
 
-The project brief does not specify an existing stack. The following choices prioritize a common, maintainable web stack and an explainable data-processing workflow.
-
 | Layer | Proposed technology | Reason for choosing it |
 | --- | --- | --- |
 | Frontend | React with TypeScript | Component-based interface and static typing help maintain dashboard and review workflows as they grow. |
@@ -233,8 +229,6 @@ The project brief does not specify an existing stack. The following choices prio
 
 ## 10. Team roster and assigned roles
 
-Names are placeholders. Replace them with the complete student roster and agreed role assignments before submission.
-
 | Student | Assigned role | Main responsibilities |
 | --- | --- | --- |
 | Bianca-Ioana TĂNASE | Business Analyst | Gather requirements, document user needs, and maintain project scope. |
@@ -253,3 +247,4 @@ Names are placeholders. Replace them with the complete student roster and agreed
 | 1.1 | 2026-11-14 | Gorneanu Andrei | Team roster | Assign roles |
 | 1.2 | 2026-11-15 | Gorneanu Andrei | Team roster | Assign Frontend Dev role |
 | 1.3 | 2026-11-15 | Gorneanu Andrei | Mockups and wireframes | Create mockups |
+| 1.4 | 2026-11-17 | Gorneanu Andrei | Team roster | Remove placeholder |
