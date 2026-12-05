@@ -1,0 +1,46 @@
+"""HTTP entry point for ReconcileX."""
+
+from contextlib import asynccontextmanager
+
+from fastapi import FastAPI
+from fastapi.middleware.cors import CORSMiddleware
+from pydantic import BaseModel
+
+from app.config import get_settings
+
+settings = get_settings()
+
+
+@asynccontextmanager
+async def lifespan(_: FastAPI):
+    """Reserve a lifecycle boundary for database and polling setup."""
+    yield
+
+
+class HealthResponse(BaseModel):
+    """Public health response for local orchestration and monitoring."""
+
+    status: str
+
+
+app = FastAPI(
+    title="ReconcileX API",
+    version="0.1.0",
+    description="REST API for transaction reconciliation workspaces.",
+    lifespan=lifespan,
+)
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=settings.cors_origins,
+    allow_credentials=False,
+    allow_methods=["GET"],
+    allow_headers=[],
+)
+
+
+@app.get("/api/v1/health", response_model=HealthResponse, tags=["system"])
+async def health_check() -> HealthResponse:
+    """Report whether the HTTP service is running."""
+    return HealthResponse(status="ok")
+
