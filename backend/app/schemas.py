@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import re
+from typing import Any
 from uuid import UUID
 
 from pydantic import BaseModel, ConfigDict, Field, field_validator
@@ -96,3 +97,48 @@ class AddMembershipRequest(BaseModel):
 
 class UpdateMembershipRequest(BaseModel):
     role: MembershipRole
+
+
+class ProviderConnectionResponse(BaseModel):
+    """Safe provider representation; credentials are intentionally absent."""
+
+    model_config = ConfigDict(from_attributes=True)
+
+    id: UUID
+    workspace_id: UUID
+    name: str
+    provider_type: str
+    configuration: dict[str, Any]
+    is_active: bool
+
+
+class CreateProviderConnectionRequest(BaseModel):
+    name: str = Field(min_length=1, max_length=200)
+    provider_type: str = Field(min_length=1, max_length=100)
+    configuration: dict[str, Any] = Field(default_factory=dict)
+    credentials: dict[str, Any] | None = None
+
+    @field_validator("name", "provider_type")
+    @classmethod
+    def strip_provider_text(cls, value: str) -> str:
+        normalized = value.strip()
+        if not normalized:
+            raise ValueError("This field cannot be blank.")
+        return normalized
+
+
+class UpdateProviderConnectionRequest(BaseModel):
+    name: str | None = Field(default=None, min_length=1, max_length=200)
+    configuration: dict[str, Any] | None = None
+    credentials: dict[str, Any] | None = None
+    is_active: bool | None = None
+
+    @field_validator("name")
+    @classmethod
+    def strip_provider_name(cls, value: str | None) -> str | None:
+        if value is None:
+            return None
+        normalized = value.strip()
+        if not normalized:
+            raise ValueError("Provider name cannot be blank.")
+        return normalized

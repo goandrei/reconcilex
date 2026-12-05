@@ -17,6 +17,7 @@ class Settings:
     cors_origins: list[str]
     auth_secret: str
     auth_access_token_minutes: int
+    provider_credentials_key: str
 
 
 def get_settings() -> Settings:
@@ -26,5 +27,6 @@ def get_settings() -> Settings:
         cors_origins=_cors_origins(),
         auth_secret=getenv("AUTH_SECRET", ""),
         auth_access_token_minutes=int(getenv("AUTH_ACCESS_TOKEN_MINUTES", "480")),
+        provider_credentials_key=getenv("PROVIDER_CREDENTIALS_KEY", ""),
     )
 

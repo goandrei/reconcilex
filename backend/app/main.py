@@ -7,7 +7,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 
 from app.config import get_settings
-from app.routers import auth, workspaces
+from app.routers import auth, providers, workspaces
 
 settings = get_settings()
 
@@ -40,6 +40,7 @@ app.add_middleware(
 )
 
 app.include_router(auth.router, prefix="/api/v1")
+app.include_router(providers.router, prefix="/api/v1")
 app.include_router(workspaces.router, prefix="/api/v1")
 
 

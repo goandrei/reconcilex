@@ -23,6 +23,7 @@ services:
       API_CORS_ORIGINS: ${API_CORS_ORIGINS:-http://localhost:5173}
       AUTH_SECRET: ${AUTH_SECRET:?Set AUTH_SECRET in .env before starting the API}
       AUTH_ACCESS_TOKEN_MINUTES: ${AUTH_ACCESS_TOKEN_MINUTES:-480}
+      PROVIDER_CREDENTIALS_KEY: ${PROVIDER_CREDENTIALS_KEY:-}
     ports:
       - "8000:8000"
     volumes:
