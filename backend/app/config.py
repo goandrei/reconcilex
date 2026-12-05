@@ -15,6 +15,8 @@ class Settings:
 
     database_url: str
     cors_origins: list[str]
+    auth_secret: str
+    auth_access_token_minutes: int
 
 
 def get_settings() -> Settings:
@@ -22,5 +24,7 @@ def get_settings() -> Settings:
     return Settings(
         database_url=getenv("DATABASE_URL", ""),
         cors_origins=_cors_origins(),
+        auth_secret=getenv("AUTH_SECRET", ""),
+        auth_access_token_minutes=int(getenv("AUTH_ACCESS_TOKEN_MINUTES", "480")),
     )
 
